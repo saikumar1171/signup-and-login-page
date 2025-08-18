@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Train Ticket Booking</title>
+  <style>
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7f8;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #0077b6;
+      padding: 15px 30px;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #caf0f8;
+    }
+
+    .hero {
+      flex-grow: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      background: white;
+      margin: 30px auto;
+      max-width: 450px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .hero-content h1 {
+      color: #023e8a;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .hero-content p {
+      margin-bottom: 25px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    form {
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #023e8a;
+    }
+
+    select,
+    input[type="number"] {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 20px;
+      border: 1.5px solid #90e0ef;
+      border-radius: 5px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+    }
+
+    select:focus,
+    input[type="number"]:focus {
+      border-color: #0077b6;
+      outline: none;
+    }
+
+    button.btn {
+      width: 100%;
+      background-color: #0077b6;
+      color: white;
+      padding: 14px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+    }
+
+    button.btn:hover {
+      background-color: #005f86;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background-color: #caf0f8;
+      color: #0077b6;
+      font-weight: 600;
+    }
+
+    @media (max-width: 500px) {
+      .hero {
+        max-width: 90%;
+        margin: 20px auto;
+        padding: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Train Ticket Hub</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trains</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Book Your Train Tickets</h1>
+      <p>Reserve your seats now and enjoy a smooth journey across the country.</p>
+
+      <form action="#" method="POST" class="booking-form">
+        <label for="from">From:</label>
+        <select id="from" name="from" required>
+          <option value="" disabled selected>Select Departure City</option>
+          <option value="delhi">Delhi</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="kolkata">Kolkata</option>
+          <option value="chennai">Chennai</option>
+        </select>
+
+        <label for="to">To:</label>
+        <select id="to" name="to" required>
+          <option value="" disabled selected>Select Arrival City</option>
+          <option value="delhi">Delhi</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="kolkata">Kolkata</option>
+          <option value="chennai">Chennai</option>
+        </select>
+
+        <label for="tickets">Number of Tickets:</label>
+        <input type="number" id="tickets" name="tickets" min="1" max="6" value="1" required />
+
+        <button type="submit" class="btn">Book Tickets</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Train Ticket Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>
